@@ -19,6 +19,7 @@ OC.L10N.register(
     "Disable custom URLs" : "Inhabilita URL personalitzats",
     "Redirect immediately to SSO (requires SSO to be configured on the Matrix Homeserver)" : "Redirigeix immediatament a SSO (requereix que l'SSO estigui configurat al servidor propi Matrix)",
     "Disable redirect to non-iframed version for SSO (make sure to set the headers to allow the SSO or CAS to be iframed)" : "Desactiveu la redirecció a la versió sense marcs iframe per a SSO (assegureu-vos d'establir les capçaleres per permetre que l'SSO o el CAS es puguin posar a iframes)",
+    "External domains allowed to be iframed:" : "Dominis externs que es poden incrustar en un iframe:",
     "Disable login language selector" : "Inhabilita el selector d'idioma d'inici de sessió",
     "Show labs settings" : "Mostra la configuració dels labs",
     "Make share room links go to Element for Nextcloud instead of https://matrix.to" : "Feu que els enllaços per compartir sales vagin a Element per a Nextcloud en comptes de https://matrix.to",
