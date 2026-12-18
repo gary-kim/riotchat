@@ -11,7 +11,7 @@ OC.L10N.register(
     "Custom config has been set" : "Aangepaste configuratie is ingesteld",
     "{settingName} has been set to {value}" : "{settingName} is ingesteld op {value}",
     "Custom config could not be set. Try reloading the page." : "Aangepaste configuratie kan niet worden ingesteld. Probeer de pagina opnieuw te laden.",
-    "{settingName} could not be set. Try reloading the page." : "{settingName} kon niet worden ingesteld. Herlaad de pagina.",
+    "{settingName} could not be set. Try reloading the page." : "{settingName} kan niet worden ingesteld. Laad de pagina opnieuw.",
     "Element common configuration" : "Algemene configuratie van Element",
     "Here you can configure Element." : "Hier kun je Element configureren.",
     "Default server URL:" : "Standaard-URL van de server:",
