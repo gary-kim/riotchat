@@ -19,6 +19,7 @@ OC.L10N.register(
     "Disable custom URLs" : "Desgaitu URL pertsonalizatuak",
     "Redirect immediately to SSO (requires SSO to be configured on the Matrix Homeserver)" : "Birbideratu berehala SSOra (SSO Matrix Homeserver zerbitzarian konfiguratzea eskatzen du)",
     "Disable redirect to non-iframed version for SSO (make sure to set the headers to allow the SSO or CAS to be iframed)" : "Desgaitu iframed gabeko bertsiora birbideratzea SSOrako (ziurtatu goiburuak konfiguratzen dituzula SSO edo CAS iframed izan dadin)",
+    "External domains allowed to be iframed:" : "iframe batean txertatzea baimendutako kanpoko domeinuak:",
     "Disable login language selector" : "Desgaitu saioa hasteko hizkuntza hautatzailea",
     "Show labs settings" : "Erakutsi laborategien ezarpenak",
     "Make share room links go to Element for Nextcloud instead of https://matrix.to" : "Partekatu gela estekak Nextcloud-erako Element-era joateko https://matrix.to -ra joan beharrean",
